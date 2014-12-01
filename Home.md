@@ -4,6 +4,6 @@ This is the official wiki for the **PublicAPI** project by the **HypixelDev** gr
 
 TODO
 ----
-* **Usage** section which explains how to get the API and how to "*install*" it.
-* **Examples** section which contains some java code examples to illustrate how to use the API.
+* **Installation** section which explains how to get the API and how to "*install*" it.
+* **Usage and Examples** section which contains some java code examples to illustrate how to use the API.
 * **Links** section which contains some useful links *(i.e. Dependencies, [Hypixel coding's forum link](http://hypixel.net/forums/code-creations.65/), ...)*.
