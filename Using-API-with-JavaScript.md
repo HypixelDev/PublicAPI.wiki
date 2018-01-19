@@ -6,7 +6,7 @@ Using API with [HTTP GET](https://en.wikipedia.org/wiki/Hypertext_Transfer_Proto
 ## Usage
 Get player friend list:
 
-`GET https://api.hypixel.net/friends?key=YOUR_API_KEY&player=USERNAME`
+`GET https://api.hypixel.net/friends?key=YOUR_API_KEY&uuid=UUID`
 
 Get player information:
 
