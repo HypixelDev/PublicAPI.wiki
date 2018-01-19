@@ -1,6 +1,8 @@
 
 Using API with [HTTP GET](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods).
 
+
+
 ## Usage
 Get player friend list:
 
