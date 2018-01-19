@@ -1,5 +1,3 @@
-PublicAPI wiki - by HypixelDev
-=========================
 This is the official wiki for the **PublicAPI** project by the **HypixelDev** group.
 
 TODO
