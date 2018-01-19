@@ -14,19 +14,19 @@ Get player information:
 
 Get boosters list:
 
-`https://api.hypixel.net/boosters?key=YOUR_API_KEY`
+`GET https://api.hypixel.net/boosters?key=YOUR_API_KEY`
 
 Get guild ID (Using in "Guild Info"):
 
-`https://api.hypixel.net/findGuild?key=YOUR_API_KEY&byName=GUILD_NAME`
+`GET https://api.hypixel.net/findGuild?key=YOUR_API_KEY&byName=GUILD_NAME`
 
 Get guild information:
 
-`https://api.hypixel.net/findGuild?key=YOUR_API_KEY&id=GUILD_ID`
+`GET https://api.hypixel.net/findGuild?key=YOUR_API_KEY&id=GUILD_ID`
 
 Get player session info:
 
-`https://api.hypixel.net/session?key=YOUR_API_KEY&player=USERNAME`
+`GET https://api.hypixel.net/session?key=YOUR_API_KEY&player=USERNAME`
 
 
 ## Try API
