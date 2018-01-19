@@ -22,7 +22,7 @@ Get guild ID (Using in "Guild Info"):
 
 Get guild information:
 
-`GET https://api.hypixel.net/findGuild?key=YOUR_API_KEY&id=GUILD_ID`
+`GET https://api.hypixel.net/guild?key=YOUR_API_KEY&id=GUILD_ID`
 
 Get player session info:
 
