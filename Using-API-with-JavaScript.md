@@ -34,12 +34,6 @@ Get guild information:
 GET https://api.hypixel.net/guild?key=YOUR_API_KEY&id=GUILD_ID
 ```
 
-Get player session info:
-
-```HTTP
-GET https://api.hypixel.net/session?key=YOUR_API_KEY&player=USERNAME
-```
-
 
 ## Try API
 
