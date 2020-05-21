@@ -1,4 +1,4 @@
-This is the official wiki for the **PublicAPI** project by the **HypixelDev** group.. An now you can login to [our site](https://hackerone.com/)!
+This is the official wiki for the **PublicAPI** project by the **HypixelDev** group..
 
 TODO
 ----
