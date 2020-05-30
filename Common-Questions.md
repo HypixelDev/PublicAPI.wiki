@@ -35,9 +35,17 @@ If any of the above fields have the value `NONE` or `NORMAL`, they should be tre
   - Both are likely only used for avatar frames on the forums
   - If either of these fields are not present, they default to false
 
+## How do I convert those long numbers to dates?
+###### ie 1590849084000 ==> Saturday, May 30, 2020 2:31:24 PM
+In the API, fields related to dates or times will typically be stored as some pretty-big looking numbers (for example, `player.lastLogin`, `guild.created`, `guild.members[i].joined`). These numbers are timestamps that represent how many milliseconds have passed since the Unix epoch, or January 1, 1970 at 00:00:00 UTC (see [here](https://en.wikipedia.org/wiki/Unix_time) for more info).
+How exactly you convert these timestamps to readable dates depends on the language, but most modern languages have APIs capable of doing this. For example:
+- Java: `new Date(long milliseconds)`
+- JavaScript: `new Date(milliseconds)`
+- Python: `datetime.datetime.fromtimestamp(milliseconds // 1000.0)`
+- etc
+
 TODO
 ----
-- How do I convert numbers to dates?
 - How do I check if a player is online?
 - How do I calculate network level?
 - How do I calculate guild level?
