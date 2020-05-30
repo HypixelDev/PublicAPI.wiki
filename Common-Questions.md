@@ -60,7 +60,15 @@ As of [9e18c01](https://github.com/HypixelDev/PublicAPI/commit/9e18c01) though, 
 **NOTE:**  
 Players have the ability to hide this information in the API, so be aware that if `session.online` is `false`, they could actually be online.
 
+# How do I find a player's network level?
+Currently, the player endpoint does not provide the player's level. However, it can be calculated from a player's network experience, which can be found under `player.networkExp`. The formula for calculating network level from network experience is as follows:
+
+![network level formula](https://i.imgur.com/ZwEZQAE.png)
+
+The integer part of the result represents their current network level and the decimal represents their progress on their current level (ie 389.42 means the player's current level is 389 and they are 42% of the way to level 390). We can also switch that equation around to find the total experience needed to reach a certain level:
+
+![xp needed formula](https://i.imgur.com/4kcWpn0.png)
+
 TODO
 ----
-- How do I calculate network level?
 - How do I calculate guild level?
