@@ -2,6 +2,8 @@ This page aims to answer some common questions users have about the Hypixel Publ
 
 # Table of Contents
 1. [How do I get a player's rank prefix?](#how-do-i-get-a-players-rank-prefix)
+2. [How do I convert those long numbers to dates?](#how-do-i-convert-those-long-numbers-to-dates)
+3. [How do I check if a player is online?](#how-do-i-check-if-a-player-is-online)
 
 # How do I get a player's rank prefix?
 ###### ie [HELPER], [OWNER], [YOUTUBER], [VIP+], etc
@@ -44,15 +46,21 @@ If any of the above fields have the value `NONE` or `NORMAL`, they should be tre
 
 # How do I convert those long numbers to dates?
 ###### ie 1590849084000 ==> Saturday, May 30, 2020 2:31:24 PM
-In the API, fields related to dates or times will typically be stored as some pretty-big looking numbers (for example, `player.lastLogin`, `guild.created`, `guild.members[i].joined`). These numbers are timestamps that represent how many milliseconds have passed since the Unix epoch, or January 1, 1970 at 00:00:00 UTC (see [here](https://en.wikipedia.org/wiki/Unix_time) for more info).
+In the API, fields related to dates or times will typically be stored as some pretty-big looking numbers (for example, `player.lastLogin`, `guild.created`, `guild.members[i].joined`). These numbers are timestamps that represent how many milliseconds have passed since the Unix epoch, or January 1, 1970 at 00:00:00 UTC (see [here](https://en.wikipedia.org/wiki/Unix_time) for more info).  
 How exactly you convert these timestamps to readable dates depends on the language, but most modern languages have APIs capable of doing this. For example:
 - Java: `new Date(long milliseconds)`
 - JavaScript: `new Date(milliseconds)`
 - Python: `datetime.datetime.fromtimestamp(milliseconds // 1000.0)`
 - etc
 
+# How do I check if a player is online?
+The old way of checking if a player was online was to use the player endpoint's `player.lastLogin` and `player.lastLogout` values; more specifically, if `lastLogin > lastLogout` then the player is online. The problem with this is that those fields may not be present for staff, youtubers, and players who have not logged in recently.  
+As of [9e18c01](https://github.com/HypixelDev/PublicAPI/commit/9e18c01) though, we now have a [status endpoint](https://github.com/HypixelDev/PublicAPI/blob/master/Documentation/methods/status.md) which allows you to check the online status of any player simply by looking at the `session.online` value. If you would prefer not to send an extra request just to check online status, the old method still works most of the time. However, the new method is more reliable and also provided information like the player's current game and mode.  
+
+**NOTE:**  
+Players have the ability to hide this information in the API, so be aware that if `session.online` is `false`, they could actually be online.
+
 TODO
 ----
-- How do I check if a player is online?
 - How do I calculate network level?
 - How do I calculate guild level?
