@@ -1,4 +1,4 @@
-This is the official wiki for the **PublicAPI** project by the **HypixelDev** group..
+This is the official wiki for the **Hypixel PublicAPI**. See the sidebar for installation, usage, and other useful links.
 
 TODO
 ----
