@@ -34,19 +34,19 @@ Your API key is to be treated just like a password. You should never share your 
 ## Setting Up your Workspace
 To start using the Java API, you will first need to open up a Java IDE of your choice. For this tutorial, we will be using IntelliJ IDEA (2020.1.1).
 
-**1. Firstly, you will need to create a new project. In IntelliJ, there is a button for this on the welcome screen:**
+**1. Firstly, you will need to create a new project. In IntelliJ, there is a button for this on the welcome screen:**  
 !["Create New Project" button](https://i.imgur.com/JIOPhRp.png)  
 
-**2. Then, select the `Maven` project option and click `Next`:**
+**2. Then, select the `Maven` project option and click `Next`:**  
 ![Maven project](https://i.imgur.com/SKrwlgU.png)  
 
-**3. Type in the name of your project and press the `Finish` button. This will create your new Maven project with that name:**
+**3. Type in the name of your project and press the `Finish` button. This will create your new Maven project with that name:**  
 ![Set project name & finish](https://i.imgur.com/mkuEVOq.png)
 
-**4. In the Project window that appears, click on the folder with your project's name and double-click the `pom.xml` file:**
+**4. In the Project window that appears, click on the folder with your project's name and double-click the `pom.xml` file:**  
 ![Open pom.xml](https://i.imgur.com/SYc3dWV.png)
 
-**5. At the end of this file (before the `</project>` tag), paste the following:**
+**5. At the end of this file (before the `</project>` tag), paste the following:**  
 ```xml
 <repositories>
   <repository>
@@ -62,9 +62,9 @@ To start using the Java API, you will first need to open up a Java IDE of your c
     <version>2.0.0</version>
   </dependency>
 </dependencies>
-```
-NOTE: If some of the text is colored red, you may need to use the `Load Maven Changes` button in the top right (see screenshot)
-![Hypixel API pom dependency](https://i.imgur.com/pADCJdU.png)
+```  
+NOTE: If some of the text is colored red, you may need to use the `Load Maven Changes` button in the top right (see screenshot)  
+![Hypixel API pom dependency](https://i.imgur.com/pADCJdU.png)  
   
 **If all goes well, you now should be able to use the Hypixel API in your very own Java project! See below for more information on using the API in various projects.**
 
