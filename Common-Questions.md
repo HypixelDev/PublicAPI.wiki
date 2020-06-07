@@ -4,6 +4,7 @@ This page aims to answer some common questions users have about the Hypixel Publ
 1. [How do I get a player's rank prefix?](#how-do-i-get-a-players-rank-prefix)
 2. [How do I convert those long numbers to dates?](#how-do-i-convert-those-long-numbers-to-dates)
 3. [How do I check if a player is online?](#how-do-i-check-if-a-player-is-online)
+4. [How do I find a player's network level?](#how-do-i-find-a-players-network-level)
 
 # How do I get a player's rank prefix?
 ###### ie [HELPER], [OWNER], [YOUTUBER], [VIP+], etc
