@@ -58,8 +58,9 @@ How exactly you convert these timestamps to readable dates depends on the langua
 The old way of checking if a player was online was to use the player endpoint's `player.lastLogin` and `player.lastLogout` values; more specifically, if `lastLogin > lastLogout` then the player is online. The problem with this is that those fields may not be present for staff, youtubers, and players who have not logged in recently.  
 As of [9e18c01](https://github.com/HypixelDev/PublicAPI/commit/9e18c01) though, we now have a [status endpoint](https://github.com/HypixelDev/PublicAPI/blob/master/Documentation/methods/status.md) which allows you to check the online status of any player simply by looking at the `session.online` value. If you would prefer not to send an extra request just to check online status, the old method still works most of the time. However, the new method is more reliable and also provided information like the player's current game and mode.  
 
-**NOTE:**  
-Players have the ability to hide this information in the API, so be aware that if `session.online` is `false`, they could actually be online.
+**NOTES:**  
+- Players have the ability to hide this information in the API, so be aware that if `session.online` is `false`, they could actually be online.
+- You can check if a player has hidden their session status by checking `player.settings.apiSession` (in the player endpoint). If that field is `false`, then they have hidden their session status in the API. If it does not exist, assume it is set to `true`.
 
 # How do I find a player's network level?
 Currently, the player endpoint does not provide the player's level. However, it can be calculated from a player's network experience, which can be found under `player.networkExp`. The formula for calculating network level from network experience is as follows:
