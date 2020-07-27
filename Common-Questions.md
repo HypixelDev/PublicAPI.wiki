@@ -10,7 +10,7 @@ This page aims to answer some common questions users have about the Hypixel Publ
 ###### ie [HELPER], [OWNER], [YOUTUBER], [VIP+], etc
 In the [player endpoint](https://github.com/HypixelDev/PublicAPI/blob/master/Documentation/methods/player.md), a player's rank is actually split up across 5 different fields. When displaying a player's rank, these fields take precedence in the following order:
 1. `player.prefix` - If this field is set, its value overrides the player's normal rank prefix
-    1. *ie A prefix of `§c[OWNER]` overrides the default `ADMIN` prefix*  
+    1. *e.g. A prefix of `§c[OWNER]` overrides the default `ADMIN` prefix*  
 
 2. `player.rank` - The player's special rank
     1. `ADMIN`, `MODERATOR`, `HELPER` or `YOUTUBER`  
