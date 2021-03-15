@@ -13,7 +13,7 @@ In the [player endpoint](https://github.com/HypixelDev/PublicAPI/blob/master/Doc
     1. *e.g. A prefix of `§c[OWNER]` overrides the default `ADMIN` prefix*  
 
 2. `player.rank` - The player's special rank
-    1. `ADMIN`, `MODERATOR`, `HELPER` or `YOUTUBER`  
+    1. `ADMIN`, `GAME_MASTER`, `MODERATOR`, `HELPER` or `YOUTUBER`  
 
 3. `player.monthlyPackageRank` - The player's subscription-based rank
     1. Currently only `SUPERSTAR` for MVP++ players  
