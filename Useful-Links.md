@@ -14,5 +14,5 @@ Dependencies
 Resources
 ----
 - API Help Forum: [hypixel.net/forums/code-help](https://hypixel.net/forums/111)
-- Documentation: [github.com/HypixelDev/PublicAPI/tree/master/Documentation](https://github.com/HypixelDev/PublicAPI/tree/master/Documentation)
+- Documentation: [https://api.hypixel.net/](https://api.hypixel.net/)
 - Unofficial Hypixel API Wrappers: [hypixel.net/threads/hypixel-api-wrappers](https://hypixel.net/threads/1387746)
