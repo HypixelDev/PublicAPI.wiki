@@ -3,7 +3,7 @@
 * Using the API
   * [Java](https://github.com/HypixelDev/PublicAPI/wiki/Using-the-API-with-Java)
   * [JavaScript](https://github.com/HypixelDev/PublicAPI/wiki/Using-the-API-with-JavaScript)  
-  * [Documentation](https://github.com/HypixelDev/PublicAPI/tree/master/Documentation)
+  * [Documentation](https://api.hypixel.net)
 
 * Need Help?
   * [FAQ](https://github.com/HypixelDev/PublicAPI/wiki/Common-Questions)
