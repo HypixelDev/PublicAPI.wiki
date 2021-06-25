@@ -50,16 +50,16 @@ To start using the Java API, you will first need to open up a Java IDE of your c
 ```xml
 <repositories>
   <repository>
-    <id>jitpack.io</id>
-    <url>https://jitpack.io</url>
+    <id>Hypixel</id>
+    <url>https://repo.hypixel.net/repository/Hypixel/</url>
   </repository>
 </repositories>
 
 <dependencies>
   <dependency>
-    <groupId>com.github.HypixelDev.PublicAPI</groupId>
-    <artifactId>Java</artifactId>
-    <version>2.0.0</version>
+    <groupId>net.hypixel</groupId>
+    <artifactId>HypixelAPI</artifactId>
+    <version>3.0.0</version>
   </dependency>
 </dependencies>
 ```  
